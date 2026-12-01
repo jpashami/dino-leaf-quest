@@ -13,3 +13,7 @@ A tiny, kid-friendly dinosaur game. One HTML file, no install, no internet neede
 - **⏸ Menu** button (or ESC / P) pauses: Keep Playing, 🔄 Restart, or 🏠 Exit to Start
 
 No enemies, no losing — just exploring and growing. The full story is in [STORY.md](STORY.md).
+
+## Support
+
+This game is free, with no ads. If your family enjoys it, you can [buy me a coffee](https://buymeacoffee.com/pixelgame) ☕. More free games for kids: [Pixel Games](https://jpashami.github.io/).
